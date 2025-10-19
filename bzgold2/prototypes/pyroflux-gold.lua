@@ -10,7 +10,7 @@ if util.se6() then
     max_temperature = 600,
     base_color = {r=.9, g=.8, b=.3},
     flow_color = {r=.9, g=.8, b=.3},
-    icons = {{icon = "__bzgold__/graphics/icons/molten-gold.png", icon_size = 128}},
+    icons = {{icon = "__bzgold2__/graphics/icons/molten-gold.png", icon_size = 128}},
     order = "a[molten]-a",
     pressure_to_speed_ratio = 0.4,
     flow_to_energy_ratio = 0.59,

@@ -7,7 +7,7 @@ if not (mods.bobelectronics or mods.MDbobelectronics or mods.MDbobelectronics2) 
     {
       type = "item",
       name = "mainboard",
-      icon = "__bzgold__/graphics/icons/mainboard.png",
+      icon = "__bzgold2__/graphics/icons/mainboard.png",
       icon_size = 128,
       subgroup = "intermediate-product",
       order = "b[mainboard]",
@@ -31,7 +31,7 @@ if not (mods.bobelectronics or mods.MDbobelectronics or mods.MDbobelectronics2) 
         type = "recipe",
         name = "mainboard-holmium",
         icons = {
-          { icon = "__bzgold__/graphics/icons/mainboard.png", icon_size = 128 },
+          { icon = "__bzgold2__/graphics/icons/mainboard.png", icon_size = 128 },
           { icon = "__space-exploration-graphics__/graphics/icons/holmium-solenoid.png", icon_size = 64, scale=.25, shift={-8, -8} },
         },
         category = "crafting-with-fluid",

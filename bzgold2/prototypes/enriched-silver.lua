@@ -6,7 +6,7 @@ data:extend({
     type = "item",
     name = "enriched-silver",
     icon_size = 128,
-    icon = "__bzgold__/graphics/icons/enriched-silver.png",
+    icon = "__bzgold2__/graphics/icons/enriched-silver.png",
       -- pictures = {
       --   {filename="__bzgold__/graphics/icons/enriched-silver.png", size=64, scale=0.5},
       --   {filename="__bzgold__/graphics/icons/enriched-silver-2.png", size=64, scale=0.5},
@@ -51,7 +51,7 @@ data:extend({
     type = "recipe",
     name = "enriched-silver",
     main_product = "enriched-silver",
-    icon = "__bzgold__/graphics/icons/enriched-silver.png",
+    icon = "__bzgold2__/graphics/icons/enriched-silver.png",
     icon_size = 128,
     category = "chemistry",
     energy_required = 3,
@@ -82,8 +82,8 @@ data:extend({
       localised_name = {"item-name.enriched-silver"},
       icons =
       {
-        { icon = "__bzgold__/graphics/icons/silver-plate.png", icon_size = 128, icon_mipmaps = 3, },
-        { icon = "__bzgold__/graphics/icons/enriched-silver.png", icon_size = 128, scale=0.125, shift= {-8, -8}},
+        { icon = "__bzgold2__/graphics/icons/silver-plate.png", icon_size = 128, icon_mipmaps = 3, },
+        { icon = "__bzgold2__/graphics/icons/enriched-silver.png", icon_size = 128, scale=0.125, shift= {-8, -8}},
       },
       category = "smelting",
       energy_required = 8,

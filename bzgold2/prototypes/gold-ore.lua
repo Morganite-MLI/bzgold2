@@ -18,7 +18,7 @@ data:extend({
 	{
     type = "resource",
     name = "gold-ore",
-    icon = "__bzgold__/graphics/icons/gold-ore.png",
+    icon = "__bzgold2__/graphics/icons/gold-ore.png",
     icon_size = 128,
     flags = {"placeable-neutral"},
     order="a-b-a",
@@ -59,7 +59,7 @@ data:extend({
         {
           sheet =
           {
-      filename = "__bzgold__/graphics/entity/ores/hr-gold-ore.png",
+      filename = "__bzgold2__/graphics/entity/ores/hr-gold-ore.png",
         priority = "extra-high",
         size = 128,
         frame_count = 8,
@@ -72,13 +72,13 @@ data:extend({
       type = "item",
       name = "gold-ore",
       icon_size = 128,
-      icon = "__bzgold__/graphics/icons/gold-ore.png",
+      icon = "__bzgold2__/graphics/icons/gold-ore.png",
       pictures = {
-        {filename="__bzgold__/graphics/icons/gold-ore.png", size=128, scale=0.25},
-        {filename="__bzgold__/graphics/icons/gold-ore-1.png", size=128, scale=0.25},
-        {filename="__bzgold__/graphics/icons/gold-ore-2.png", size=128, scale=0.25},
-        {filename="__bzgold__/graphics/icons/gold-ore-3.png", size=128, scale=0.25},
-        {filename="__bzgold__/graphics/icons/gold-ore-4.png", size=128, scale=0.25},
+        {filename="__bzgold2__/graphics/icons/gold-ore.png", size=128, scale=0.25},
+        {filename="__bzgold2__/graphics/icons/gold-ore-1.png", size=128, scale=0.25},
+        {filename="__bzgold2__/graphics/icons/gold-ore-2.png", size=128, scale=0.25},
+        {filename="__bzgold2__/graphics/icons/gold-ore-3.png", size=128, scale=0.25},
+        {filename="__bzgold2__/graphics/icons/gold-ore-4.png", size=128, scale=0.25},
       },
       subgroup = "raw-resource",
       order = "a-a-a",
@@ -108,7 +108,7 @@ data:extend({
     pictures =
     {
       {
-        filename = "__bzgold__/graphics/entity/ores/particle/hr-gold-ore-particle-1.png",
+        filename = "__bzgold2__/graphics/entity/ores/particle/hr-gold-ore-particle-1.png",
         priority = "extra-high",
         width = 32,
         height = 32,
@@ -116,7 +116,7 @@ data:extend({
         scale = 0.5
       },
       {
-        filename = "__bzgold__/graphics/entity/ores/particle/hr-gold-ore-particle-2.png",
+        filename = "__bzgold2__/graphics/entity/ores/particle/hr-gold-ore-particle-2.png",
         priority = "extra-high",
         width = 32,
         height = 32,
@@ -124,7 +124,7 @@ data:extend({
         scale = 0.5
       },
       {
-        filename = "__bzgold__/graphics/entity/ores/particle/hr-gold-ore-particle-3.png",
+        filename = "__bzgold2__/graphics/entity/ores/particle/hr-gold-ore-particle-3.png",
         priority = "extra-high",
         width = 32,
         height = 32,
@@ -132,7 +132,7 @@ data:extend({
         scale = 0.5
       },
       {
-        filename = "__bzgold__/graphics/entity/ores/particle/hr-gold-ore-particle-4.png",
+        filename = "__bzgold2__/graphics/entity/ores/particle/hr-gold-ore-particle-4.png",
         priority = "extra-high",
         width = 32,
         height = 32,
@@ -143,7 +143,7 @@ data:extend({
     shadows =
     {
       {
-        filename = "__bzgold__/graphics/entity/ores/particle/hr-gold-ore-particle-shadow-1.png",
+        filename = "__bzgold2__/graphics/entity/ores/particle/hr-gold-ore-particle-shadow-1.png",
         priority = "extra-high",
         width = 32,
         height = 32,
@@ -151,7 +151,7 @@ data:extend({
         scale = 0.5
       },
       {
-        filename = "__bzgold__/graphics/entity/ores/particle/hr-gold-ore-particle-shadow-2.png",
+        filename = "__bzgold2__/graphics/entity/ores/particle/hr-gold-ore-particle-shadow-2.png",
         priority = "extra-high",
         width = 32,
         height = 32,
@@ -159,7 +159,7 @@ data:extend({
         scale = 0.5
       },
       {
-        filename = "__bzgold__/graphics/entity/ores/particle/hr-gold-ore-particle-shadow-3.png",
+        filename = "__bzgold2__/graphics/entity/ores/particle/hr-gold-ore-particle-shadow-3.png",
         priority = "extra-high",
         width = 32,
         height = 32,
@@ -167,7 +167,7 @@ data:extend({
         scale = 0.5
       },
       {
-        filename = "__bzgold__/graphics/entity/ores/particle/hr-gold-ore-particle-shadow-4.png",
+        filename = "__bzgold2__/graphics/entity/ores/particle/hr-gold-ore-particle-shadow-4.png",
         priority = "extra-high",
         width = 32,
         height = 32,

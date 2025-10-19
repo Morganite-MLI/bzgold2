@@ -4,7 +4,7 @@ data:extend({
   {
     type = "item",
     name = "gold-ingot",
-    icon = "__bzgold__/graphics/icons/gold-ingot.png",
+    icon = "__bzgold2__/graphics/icons/gold-ingot.png",
     icon_size = 128,
     subgroup = "raw-resource",
     order = "b[gold-ingot]",
@@ -15,7 +15,7 @@ data:extend({
     name = "gold-processing",
     icons = {
       {
-        icon = "__bzgold__/graphics/technology/gold-processing.png",
+        icon = "__bzgold2__/graphics/technology/gold-processing.png",
         icon_size = 256,
       },
     },

@@ -114,7 +114,7 @@ if util.se6() then
   util.replace_some_ingredient("se-empty-data-gold", "copper-plate", 4, "gold-ingot", 1)
   util.set_product_amount("se-empty-data-gold", "se-empty-data", 3)
   util.add_icon("se-empty-data-gold", {
-    icon = "__bzgold__/graphics/icons/gold-ingot.png",
+    icon = "__bzgold2__/graphics/icons/gold-ingot.png",
     icon_size = 128, scale = 0.20, shift = {8,-8}
   })
   util.add_unlock("se-space-data-card", "se-empty-data-gold")

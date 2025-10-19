@@ -5,7 +5,7 @@ data:extend({
   {
     type = "item",
     name = "platinum-powder",
-    icon = "__bzgold__/graphics/icons/platinum-powder.png",
+    icon = "__bzgold2__/graphics/icons/platinum-powder.png",
     icon_size = 64,
     subgroup = "raw-resource",
     order = "b[platinum-powder]",
@@ -14,7 +14,7 @@ data:extend({
   {
     type = "item",
     name = "platinum-ingot",
-    icon = "__bzgold__/graphics/icons/platinum-ingot.png",
+    icon = "__bzgold2__/graphics/icons/platinum-ingot.png",
     icon_size = 128,
     subgroup = "raw-resource",
     order = "b[platinum-ingot]",
@@ -42,7 +42,7 @@ data:extend({
     name = "platinum-processing",
     icons = {
       {
-        icon = "__bzgold__/graphics/technology/platinum-processing.png",
+        icon = "__bzgold2__/graphics/technology/platinum-processing.png",
         icon_size = 256,
       },
     },

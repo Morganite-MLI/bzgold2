@@ -21,14 +21,14 @@ data:extend({
   {
     type = "item",
     name = "mlcc",
-    icon = "__bzgold__/graphics/icons/mlcc.png",
+    icon = "__bzgold2__/graphics/icons/mlcc.png",
     icon_size = 128,
       pictures = {
-        {filename="__bzgold__/graphics/icons/mlcc.png", size=128, scale=0.09375},
-        {filename="__bzgold__/graphics/icons/mlcc-1.png", size=128, scale=0.09375},
-        {filename="__bzgold__/graphics/icons/mlcc-2.png", size=128, scale=0.09375},
+        {filename="__bzgold2__/graphics/icons/mlcc.png", size=128, scale=0.09375},
+        {filename="__bzgold2__/graphics/icons/mlcc-1.png", size=128, scale=0.09375},
+        {filename="__bzgold2__/graphics/icons/mlcc-2.png", size=128, scale=0.09375},
         -- {filename="__bzgold__/graphics/icons/mlcc-3.png", size=128, scale=0.09375},
-        {filename="__bzgold__/graphics/icons/mlcc-4.png", size=128, scale=0.09375},
+        {filename="__bzgold2__/graphics/icons/mlcc-4.png", size=128, scale=0.09375},
         -- {filename="__bzgold__/graphics/icons/mlcc.png", size=128, scale=0.0625},
         -- {filename="__bzgold__/graphics/icons/mlcc-1.png", size=128, scale=0.0625},
         -- {filename="__bzgold__/graphics/icons/mlcc-2.png", size=128, scale=0.0625},
@@ -54,7 +54,7 @@ data:extend({
     name = "advanced-capacitors",
     icons = {
       {
-        icon = "__bzgold__/graphics/technology/mlcc.png",
+        icon = "__bzgold2__/graphics/technology/mlcc.png",
         icon_size = 256,
       },
     },

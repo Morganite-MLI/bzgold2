@@ -5,7 +5,7 @@ if util.se6() and util.me.silver() then
   {
     type = "item",
     name = "silver-ingot",
-    icons = {{icon = "__bzgold__/graphics/icons/silver-ingot.png", icon_size = 128}},
+    icons = {{icon = "__bzgold2__/graphics/icons/silver-ingot.png", icon_size = 128}},
     order = "b-b",
     stack_size = 50,
     subgroup = "silver",
@@ -17,7 +17,7 @@ if util.se6() and util.me.silver() then
     max_temperature = 600,
     base_color = {r=.8, g=.80, b=.80},
     flow_color = {r=.8, g=.80, b=.80},
-    icons = {{icon = "__bzgold__/graphics/icons/molten-silver.png", icon_size = 128}},
+    icons = {{icon = "__bzgold2__/graphics/icons/molten-silver.png", icon_size = 128}},
     order = "a[molten]-a",
     pressure_to_speed_ratio = 0.4,
     flow_to_energy_ratio = 0.59,
@@ -62,8 +62,8 @@ if util.se6() and util.me.silver() then
     name = "silver-ingot-to-plate",
 
     icons = {
-      {icon = "__bzgold__/graphics/icons/silver-plate.png", icon_size = 128, icon_mipmaps = 3},
-      {icon = "__bzgold__/graphics/icons/silver-ingot.png", icon_size = 128, scale = 0.125, shift = {-8, -8}},
+      {icon = "__bzgold2__/graphics/icons/silver-plate.png", icon_size = 128, icon_mipmaps = 3},
+      {icon = "__bzgold2__/graphics/icons/silver-ingot.png", icon_size = 128, scale = 0.125, shift = {-8, -8}},
     },
     results = {
       {type = "item", name = "silver-plate", amount = 10},

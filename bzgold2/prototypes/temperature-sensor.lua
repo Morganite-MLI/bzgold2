@@ -20,7 +20,7 @@ data:extend({
   {
     type = "item",
     name = "temperature-sensor",
-    icon = "__bzgold__/graphics/icons/temperature-sensor.png",
+    icon = "__bzgold2__/graphics/icons/temperature-sensor.png",
     icon_size = 128,
     subgroup = "intermediate-product",
     order = "b[gold-ingot]",
@@ -41,7 +41,7 @@ data:extend({
     name = "temperature-regulation",
     icons = {
       {
-        icon = "__bzgold__/graphics/technology/temperature-sensor.png",
+        icon = "__bzgold2__/graphics/technology/temperature-sensor.png",
         icon_size = 256,
       },
     },

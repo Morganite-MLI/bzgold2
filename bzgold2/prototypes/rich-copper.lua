@@ -11,7 +11,7 @@ if mods.Krastorio2 then
   data:extend({rm})
   util.add_unlock("platinum-processing", "rare-metals-1")
   util.add_unlock("palladium-processing", "rare-metals-1")
-  util.add_icon("rare-metals-1", {icon = "__bzgold__/graphics/icons/platinum-powder.png",
+  util.add_icon("rare-metals-1", {icon = "__bzgold2__/graphics/icons/platinum-powder.png",
                                   icon_size = 64, scale = 0.25, shift = {-8,8}})
 
   util.multiply_recipe("kr-rare-metals", 2)
@@ -117,7 +117,7 @@ data:extend({
 	{
     type = "resource",
     name = "rich-copper-ore",
-    icon = "__bzgold__/graphics/icons/rich-copper-ore.png",
+    icon = "__bzgold2__/graphics/icons/rich-copper-ore.png",
     icon_size = 64, icon_mipmaps = 4,
     flags = {"placeable-neutral"},
     order="a-b-a",
@@ -152,7 +152,7 @@ data:extend({
         {
           sheet =
           {
-            filename = "__bzgold__/graphics/entity/ores/hr-rich-copper-ore.png",
+            filename = "__bzgold2__/graphics/entity/ores/hr-rich-copper-ore.png",
             priority = "extra-high",
             size = 128,
             frame_count = 8,
@@ -165,12 +165,12 @@ data:extend({
       type = "item",
       name = "rich-copper-ore",
       icon_size = 64, icon_mipmaps=4,
-      icon = "__bzgold__/graphics/icons/rich-copper-ore.png",
+      icon = "__bzgold2__/graphics/icons/rich-copper-ore.png",
       pictures = {
-        {filename="__bzgold__/graphics/icons/rich-copper-ore.png", size=64, scale=0.5},
-        {filename="__bzgold__/graphics/icons/rich-copper-ore-1.png", size=64, scale=0.5},
-        {filename="__bzgold__/graphics/icons/rich-copper-ore-2.png", size=64, scale=0.5},
-        {filename="__bzgold__/graphics/icons/rich-copper-ore-3.png", size=64, scale=0.5},
+        {filename="__bzgold2__/graphics/icons/rich-copper-ore.png", size=64, scale=0.5},
+        {filename="__bzgold2__/graphics/icons/rich-copper-ore-1.png", size=64, scale=0.5},
+        {filename="__bzgold2__/graphics/icons/rich-copper-ore-2.png", size=64, scale=0.5},
+        {filename="__bzgold2__/graphics/icons/rich-copper-ore-3.png", size=64, scale=0.5},
       },
       subgroup = "raw-resource",
       order = "t-c-a",
@@ -190,7 +190,7 @@ data:extend({
     enabled = false,
     icons = {
       {icon = "__base__/graphics/icons/copper-plate.png", icon_size = 64, icon_mipmaps=4},
-      {icon = "__bzgold__/graphics/icons/rich-copper-ore.png", icon_size = 64, scale=0.25, shift = {-8,8}},
+      {icon = "__bzgold2__/graphics/icons/rich-copper-ore.png", icon_size = 64, scale=0.25, shift = {-8,8}},
       -- {icon = "__bzgold__/graphics/icons/silver-ore.png", icon_size = 128, scale=0.125, shift = {8,8}},
       -- {icon = "__bzgold__/graphics/icons/platinum-powder.png", icon_size = 64, scale=0.25, shift = {8,-8}},
       -- {icon = "__bzgold__/graphics/icons/palladium-powder.png", icon_size = 64, scale=0.25, shift = {-8,-8}},

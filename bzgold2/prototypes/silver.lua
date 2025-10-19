@@ -5,14 +5,14 @@ if util.me.silver() then
     {
       type = "item",
       name = "silver-ore",
-      icon = "__bzgold__/graphics/icons/silver-ore.png",
+      icon = "__bzgold2__/graphics/icons/silver-ore.png",
       icon_size = 128,
       pictures = {
-        {filename="__bzgold__/graphics/icons/silver-ore.png", size=128, scale=0.25},
-        {filename="__bzgold__/graphics/icons/silver-ore-1.png", size=128, scale=0.25},
-        {filename="__bzgold__/graphics/icons/silver-ore-2.png", size=128, scale=0.25},
-        {filename="__bzgold__/graphics/icons/silver-ore-3.png", size=128, scale=0.25},
-        {filename="__bzgold__/graphics/icons/silver-ore-4.png", size=128, scale=0.25},
+        {filename="__bzgold2__/graphics/icons/silver-ore.png", size=128, scale=0.25},
+        {filename="__bzgold2__/graphics/icons/silver-ore-1.png", size=128, scale=0.25},
+        {filename="__bzgold2__/graphics/icons/silver-ore-2.png", size=128, scale=0.25},
+        {filename="__bzgold2__/graphics/icons/silver-ore-3.png", size=128, scale=0.25},
+        {filename="__bzgold2__/graphics/icons/silver-ore-4.png", size=128, scale=0.25},
       },
       subgroup = "raw-resource",
       order = "a[silver-ore]",
@@ -23,7 +23,7 @@ if util.me.silver() then
     {
       type = "item",
       name = "silver-plate",
-      icon = "__bzgold__/graphics/icons/silver-plate.png",
+      icon = "__bzgold2__/graphics/icons/silver-plate.png",
       icon_size = 128,
       subgroup = "raw-resource",
       order = "b[silver-plate]",
@@ -54,7 +54,7 @@ if util.me.silver() then
     {
       type = "item",
       name = "silver-wire",
-      icon = "__bzgold__/graphics/icons/silver-wire.png",
+      icon = "__bzgold2__/graphics/icons/silver-wire.png",
       icon_size = 64, icon_mipmaps = 4,
       subgroup = util.cablesg,
       order = "b[silver-wire]",
@@ -85,7 +85,7 @@ if util.me.silver() then
     {
       type = "item",
       name = "silver-brazing-alloy",
-      icon = "__bzgold__/graphics/icons/silver-brazing-alloy.png",
+      icon = "__bzgold2__/graphics/icons/silver-brazing-alloy.png",
       icon_size = 128,
       subgroup = "intermediate-product",
       order = "b[silver-brazing-alloy]",
@@ -115,7 +115,7 @@ if util.me.silver() then
       name = "silver-processing",
       icons = {
         {
-          icon = "__bzgold__/graphics/technology/silver-processing.png",
+          icon = "__bzgold2__/graphics/technology/silver-processing.png",
           icon_size = 256,
         },
       },

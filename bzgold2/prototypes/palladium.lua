@@ -5,7 +5,7 @@ data:extend({
   {
     type = "item",
     name = "palladium-powder",
-    icon = "__bzgold__/graphics/icons/palladium-powder.png",
+    icon = "__bzgold2__/graphics/icons/palladium-powder.png",
     icon_size = 64,
     subgroup = "raw-resource",
     order = "b[palladium-powder]",
@@ -14,7 +14,7 @@ data:extend({
   {
     type = "item",
     name = "palladium-ingot",
-    icon = "__bzgold__/graphics/icons/palladium-ingot.png",
+    icon = "__bzgold2__/graphics/icons/palladium-ingot.png",
     icon_size = 128,
     subgroup = "raw-resource",
     order = "b[palladium-ingot]",
@@ -42,7 +42,7 @@ data:extend({
     name = "palladium-processing",
     icons = {
       {
-        icon = "__bzgold__/graphics/technology/palladium-processing.png",
+        icon = "__bzgold2__/graphics/technology/palladium-processing.png",
         icon_size = 256,
       },
     },
@@ -72,7 +72,7 @@ data:extend({
   {
     type = "item",
     name = "titanium-palladium-flange",
-    icon = "__bzgold__/graphics/icons/titanium-palladium-alloy.png",
+    icon = "__bzgold2__/graphics/icons/titanium-palladium-alloy.png",
     icon_size = 128,
     subgroup = "intermediate-product",
     order = "b[palladium-ingot]",

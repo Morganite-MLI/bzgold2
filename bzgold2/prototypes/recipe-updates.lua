@@ -77,7 +77,7 @@ if mods.Krastorio2 and util.me.silver() then
   local amt = util.get_amount("kr-blank-tech-card")
   util.set_product_amount("blank-tech-card-silver", "kr-blank-tech-card", amt)
   util.add_icon("blank-tech-card-silver", {
-    icon = "__bzgold__/graphics/icons/silver-wire.png",
+    icon = "__bzgold2__/graphics/icons/silver-wire.png",
     icon_size = 64, icon_mipmaps = 4, scale = 0.25, shift = {8,-8}
   })
   util.add_unlock("silver-processing", "blank-tech-card-silver")

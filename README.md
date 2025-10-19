@@ -1,3 +1,7 @@
+**This is an unofficial update to Factorio 2.0 and it stays until Brevven takes over again.**
+
+**Compatibility with Space Age is explicitly excluded until someone integrates it nicely.**
+
 # Noble Metals
 
 Adds gold, silver, platinum and palladium to the game. Reworks processing units and much more.

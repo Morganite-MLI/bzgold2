@@ -6,13 +6,13 @@ if util.me.catalysis() then
     {
       type = "item",
       name = "ptpd-catalyst",
-      icon = "__bzgold__/graphics/icons/ptpd-catalyst.png",
+      icon = "__bzgold2__/graphics/icons/ptpd-catalyst.png",
       icon_size = 128,
       pictures = {
-        {filename="__bzgold__/graphics/icons/ptpd-catalyst.png", size=128, scale=0.25},
-        {filename="__bzgold__/graphics/icons/ptpd-catalyst-1.png", size=128, scale=0.25},
-        {filename="__bzgold__/graphics/icons/ptpd-catalyst-2.png", size=128, scale=0.25},
-        {filename="__bzgold__/graphics/icons/ptpd-catalyst-3.png", size=128, scale=0.25},
+        {filename="__bzgold2__/graphics/icons/ptpd-catalyst.png", size=128, scale=0.25},
+        {filename="__bzgold2__/graphics/icons/ptpd-catalyst-1.png", size=128, scale=0.25},
+        {filename="__bzgold2__/graphics/icons/ptpd-catalyst-2.png", size=128, scale=0.25},
+        {filename="__bzgold2__/graphics/icons/ptpd-catalyst-3.png", size=128, scale=0.25},
       },
       subgroup = "intermediate-product",
       order = "b[catalyst]",
@@ -27,7 +27,7 @@ if util.me.catalysis() then
           icon_size = 256,
         },
         {
-          icon = "__bzgold__/graphics/icons/ptpd-catalyst.png",
+          icon = "__bzgold2__/graphics/icons/ptpd-catalyst.png",
           icon_size = 128, shift={0,20}
         },
       },

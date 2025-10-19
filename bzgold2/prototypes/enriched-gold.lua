@@ -17,7 +17,7 @@ data:extend({
     type = "item",
     name = "enriched-gold",
     icon_size = 128,
-    icon = "__bzgold__/graphics/icons/enriched-gold.png",
+    icon = "__bzgold2__/graphics/icons/enriched-gold.png",
       -- pictures = {
       --   {filename="__bzgold__/graphics/icons/enriched-gold.png", size=64, scale=0.5},
       --   {filename="__bzgold__/graphics/icons/enriched-gold-2.png", size=64, scale=0.5},

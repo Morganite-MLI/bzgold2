@@ -12,7 +12,7 @@ if mods["Krastorio2"] then
       unlocked_by_technology = "gold-matter-processing",
     },
     k2baseicon = "stone",
-    icon = {icon = "__bzgold__/graphics/icons/gold-ore.png", icon_size = 128, scale = 1}
+    icon = {icon = "__bzgold2__/graphics/icons/gold-ore.png", icon_size = 128, scale = 1}
   })
 
   util.k2matter({
@@ -25,6 +25,6 @@ if mods["Krastorio2"] then
       unlocked_by_technology = "silver-matter-processing",
     },
     k2baseicon = "stone",
-    icon = {icon = "__bzgold__/graphics/icons/silver-ore.png", icon_size = 128, scale = 1}
+    icon = {icon = "__bzgold2__/graphics/icons/silver-ore.png", icon_size = 128, scale = 1}
   })
 end

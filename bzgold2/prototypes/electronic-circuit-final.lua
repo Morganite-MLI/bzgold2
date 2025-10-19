@@ -17,7 +17,7 @@ if util.me.silver() then
     util.set_icons("basic-electronic-components-silver", {
       bec_icon,
       {
-        icon = "__bzgold__/graphics/icons/silver-wire.png",
+        icon = "__bzgold2__/graphics/icons/silver-wire.png",
         icon_size = 64, icon_mipmaps = 4, scale = 0.3, shift = {-8,-8}
       }
     })
@@ -37,7 +37,7 @@ if util.me.silver() then
     ec.localised_name = {"item-name.electronic-circuit"}
     ec.icons = {
       { icon = "__base__/graphics/icons/electronic-circuit.png" },
-      { icon = "__bzgold__/graphics/icons/silver-wire.png", scale = 0.3, shift = {8,-8} }
+      { icon = "__bzgold2__/graphics/icons/silver-wire.png", scale = 0.3, shift = {8,-8} }
     }
     data:extend({ec})
     util.set_enabled("electronic-circuit-silver", false)
@@ -59,7 +59,7 @@ if util.me.silver() then
       util.set_enabled("electronic-circuit-stone-silver", false)
       util.replace_ingredient("electronic-circuit-stone-silver", "copper-cable", "silver-wire")
       util.add_icon("electronic-circuit-stone-silver", {
-        icon = "__bzgold__/graphics/icons/silver-wire.png",
+        icon = "__bzgold2__/graphics/icons/silver-wire.png",
         icon_size = 64, icon_mipmaps = 4, scale = 0.3, shift = {8,-8}
       })
       util.add_icon("electronic-circuit-stone-silver", {

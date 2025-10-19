@@ -15,7 +15,7 @@ if util.me.alchemy() then
       results = {{type="item", name="gold-ingot", amount=1}},
       icons = {
         {
-          icon = "__bzgold__/graphics/icons/gold-ingot.png",
+          icon = "__bzgold2__/graphics/icons/gold-ingot.png",
           icon_size = 128,
         },
         {
@@ -29,7 +29,7 @@ if util.me.alchemy() then
       name = "alchemy",
       icons = {
         {
-          icon = "__bzgold__/graphics/technology/gold-processing.png",
+          icon = "__bzgold2__/graphics/technology/gold-processing.png",
           icon_size = 256,
         },
         {

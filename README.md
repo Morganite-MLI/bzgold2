@@ -1,18 +1,15 @@
 # Noble Metals
 
-[factorio mod page](https://mods.factorio.com/mod/bzgold)
-
 Adds gold, silver, platinum and palladium to the game. Reworks processing units and much more.
 
-## Version History
-See changelog.txt
+This mod adds more complexity to a vanilla Factorio game, especially after chemical science, though silver shows up earlier. As always, the more BZ mods you add the more complex the game will become.
 
-## Created by
-- [brevven](https://mods.factorio.com/user/brevven) (code, design, graphics)
+Note, when silver from this mod is used with [Lead](https://mods.factorio.com/mod/bzlead), lead outputs a silver byproduct instead of a copper byproduct.
 
-## Thanks to 
-- [snouz](https://github.com/snouz) (inspiration for logo)
+## Credits
+- Brevven ([Original mod](https://mods.factorio.com/mod/bzgold))
 - [cackling fiend](https://mods.factorio.com/user/cackling.fiend) (Update to 2.0)
+- [snouz](https://github.com/snouz) (inspiration for logo)
 
 ### Localization
 - [Klarkxy](https://github.com/klarkxy) (zh-CN)

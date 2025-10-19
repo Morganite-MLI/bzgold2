@@ -49,7 +49,7 @@ if util.me.catalysis() then
 
 
   local base = "stone"
-  if mods.bzaluminum then base = "alumina"
+  if mods.bzaluminum2 then base = "alumina"
   elseif mods.bzsilicon then base = "silica"
   end
 

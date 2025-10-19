@@ -52,7 +52,7 @@ if util.me.silver() then
       util.add_unlock("silver-processing", "electronic-circuit-silver")
     end
 
-    if mods["aai-industry"] and not mods.bzgas then
+    if mods["aai-industry"] and not mods.bzgas2 then
       local ec2 = futil.table.deepcopy(data.raw.recipe["electronic-circuit"])
       ec2.name = "electronic-circuit-stone-silver"
       data:extend({ec2})

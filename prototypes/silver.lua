@@ -103,12 +103,12 @@ if util.me.silver() then
     },
   })
 
-  if mods.bzfoundry then
+  if mods.bzfoundry2 then
     util.set_category("silver-brazing-alloy", "basic-founding")
     util.set_subgroup("silver-brazing-alloy", "foundry-intermediate")
   end
 
-  local prereqs= mods.bzaluminum and {"copper-processing"} or {"automation"}
+  local prereqs= mods.bzaluminum2 and {"copper-processing"} or {"automation"}
   data:extend({
     {
       type = "technology",

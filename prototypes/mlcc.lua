@@ -3,11 +3,11 @@ local util = require("data-util");
 if util.me.palladium() then
 
 local ingredients = {{type="item", name="palladium-ingot", amount=1}, {type="item", name="stone", amount=2}}
-if mods.bzzirconium and mods.bzaluminum then
+if mods.bzzirconium and mods.bzaluminum2 then
   ingredients = {{type="item", name="palladium-ingot", amount=1}, {type="item", name="zirconia", amount=1}, {type="item", name="alumina", amount=1}}
 elseif mods.bzzirconium then
   ingredients = {{type="item", name="palladium-ingot", amount=1}, {type="item", name="zirconia", amount=2}}
-elseif mods.bzaluminum then
+elseif mods.bzaluminum2 then
   ingredients = {{type="item", name="palladium-ingot", amount=1}, {type="item", name="alumina", amount=2}}
 elseif mods.bzsilicon then
   ingredients = {{type="item", name="palladium-ingot", amount=1}, {type="item", name="silica", amount=3}}

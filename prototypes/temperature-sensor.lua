@@ -5,7 +5,7 @@ if util.me.platinum() then
 local base = "stone"
 if mods.bzzirconium then
   base = "zirconia"
-elseif mods.bzaluminum then
+elseif mods.bzaluminum2 then
   base = "alumina"
 elseif mods.bzsilicon then
   base = "silica"

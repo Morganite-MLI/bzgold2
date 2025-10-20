@@ -50,7 +50,7 @@ data:extend({
     order = "d",
   },
 })
-if mods.bzlead then
+if mods["bzlead2"] then
   data:extend({
     {
       type = "bool-setting",

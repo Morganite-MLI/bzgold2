@@ -136,7 +136,7 @@ if util.me.silver() then
 
   -- replace lead byproducts, set copper byproducts
   util.set_main_product("copper-plate", "copper-plate")
-  if mods.bzlead and util.me.lead_byproduct() then
+  if mods["bzlead2"] and util.me.lead_byproduct() then
     util.replace_product("lead-plate", "copper-ore", "silver-ore")
     util.replace_product("enriched-lead", "copper-ore", "silver-ore")
 

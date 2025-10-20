@@ -19,7 +19,7 @@ if util.me.alchemy() then
           icon_size = 128,
         },
         {
-          icon = "__bzlead__/graphics/icons/lead-plate.png",
+          icon = "__bzlead2__/graphics/icons/lead-plate.png",
           icon_size = 64, icon_mipmaps = 4, shift = {-8,-8}, scale=0.25,
         },
       },
@@ -33,7 +33,7 @@ if util.me.alchemy() then
           icon_size = 256,
         },
         {
-          icon = "__bzlead__/graphics/icons/lead-plate.png",
+          icon = "__bzlead2__/graphics/icons/lead-plate.png",
           icon_size = 64, icon_mipmaps = 4, shift = {-48,-48}, scale=2,
         },
       },

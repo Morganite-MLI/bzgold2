@@ -7,7 +7,7 @@ if mods.bzzirconium then
   base = "zirconia"
 elseif mods.bzaluminum2 then
   base = "alumina"
-elseif mods.bzsilicon then
+elseif mods["bzsilicon2"] then
   base = "silica"
 elseif mods.Krastorio2 then
   base = "kr-glass"

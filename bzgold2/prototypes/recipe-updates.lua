@@ -7,7 +7,7 @@ if mods.Krastorio2 then
   util.add_product("enriched-copper", {type="item", name="silver-ore", amount=1})
 end
 
-if mods.bztitanium then
+if mods["bztitanium2"] then
   util.replace_ingredient("heat-exchanger", util.titanium_plate, "titanium-palladium-flange")
   util.replace_some_ingredient("steam-turbine", util.titanium_plate, 10, "titanium-palladium-flange", 10)
   util.replace_some_ingredient("kr-advanced-steam-turbine", util.titanium_plate, 10, "titanium-palladium-flange", 10)

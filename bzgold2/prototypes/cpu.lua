@@ -1,7 +1,7 @@
 local util = require("data-util");
 
 local silicon = {type="item", name="stone", amount=30}
-if mods.bzsilicon then
+if mods["bzsilicon2"] then
   silicon = data.raw.item["silicon-wafer"] and {type="item", name="silicon-wafer", amount=30} or {type="item", name=mods.Krastorio2 and "kr-silicon" or "silicon", amount=15}
 elseif mods.Krastorio2 then
   silicon = data.raw.item["silicon-wafer"] and {type="item", name="silicon-wafer", amount=30} or {type="item", name="kr-silicon", amount=15}

@@ -9,7 +9,7 @@ elseif mods.bzzirconium then
   ingredients = {{type="item", name="palladium-ingot", amount=1}, {type="item", name="zirconia", amount=2}}
 elseif mods.bzaluminum2 then
   ingredients = {{type="item", name="palladium-ingot", amount=1}, {type="item", name="alumina", amount=2}}
-elseif mods.bzsilicon then
+elseif mods["bzsilicon2"] then
   ingredients = {{type="item", name="palladium-ingot", amount=1}, {type="item", name="silica", amount=3}}
 elseif mods.Krastorio2 then
   ingredients = {{type="item", name="palladium-ingot", amount=1}, {type="item", name="kr-sand", amount=2}}

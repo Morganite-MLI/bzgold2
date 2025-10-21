@@ -50,7 +50,7 @@ if util.me.catalysis() then
 
   local base = "stone"
   if mods.bzaluminum2 then base = "alumina"
-  elseif mods.bzsilicon then base = "silica"
+  elseif mods["bzsilicon2"] then base = "silica"
   end
 
   local fluid = "sulfuric-acid"

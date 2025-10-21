@@ -67,7 +67,7 @@ data:extend({
     order = "b-b",
   },
 })
-if mods.bztitanium then
+if mods["bztitanium2"] then
 data:extend({
   {
     type = "item",

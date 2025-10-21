@@ -3,7 +3,7 @@ local util = require("data-util");
 if util.me.platinum() then
 
 local base = "stone"
-if mods.bzzirconium then
+if mods["bzzirconium2"] then
   base = "zirconia"
 elseif mods.bzaluminum2 then
   base = "alumina"

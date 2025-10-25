@@ -8,11 +8,10 @@ if mods["Krastorio2"] then
       item_name = "gold-ore",
       matter_count = 30,
       energy_required = 10,
-      need_stabilizer = false,
-      unlocked_by_technology = "gold-matter-processing",
+      needs_stabilizer = false,
+      unlocked_by = "gold-matter-processing",
     },
-    k2baseicon = "stone",
-    icon = {icon = "__bzgold2__/graphics/icons/gold-ore.png", icon_size = 128, scale = 1}
+    icon = {icon = "__bzgold2__/graphics/icons/gold-ore.png", icon_size = 128, scale = 0.5}
   })
 
   util.k2matter({
@@ -21,10 +20,9 @@ if mods["Krastorio2"] then
       item_name = "silver-ore",
       matter_count = 8,
       energy_required = 5,
-      need_stabilizer = false,
-      unlocked_by_technology = "silver-matter-processing",
+      needs_stabilizer = false,
+      unlocked_by = "silver-matter-processing",
     },
-    k2baseicon = "stone",
-    icon = {icon = "__bzgold2__/graphics/icons/silver-ore.png", icon_size = 128, scale = 1}
+    icon = {icon = "__bzgold2__/graphics/icons/silver-ore.png", icon_size = 128, scale = 0.5}
   })
 end

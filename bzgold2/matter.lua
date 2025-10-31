@@ -15,7 +15,7 @@ if mods["Krastorio2"] then
       icon = { icon = "__bzgold2__/graphics/icons/gold-ore.png", icon_size = 128, scale = 0.5 },
     })
   end
-  if settings["bzgold-silver"].value then
+  if settings.startup["bzgold-silver"].value then
     util.k2matter({
       k2matter = {
         material = { type = "item", name = "silver-ore", amount = 8 },

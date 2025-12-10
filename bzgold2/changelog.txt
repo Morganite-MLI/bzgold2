@@ -1,4 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.0.3
+Date: 10.12.2025
+  Bug Fixes:
+    - Fix tech coal-liquefaction has no prereq with catalysis off
+    - Fix recipe name of blank-tech-card-silver
+    - Fix autoplace of rich-copper-ore
+---------------------------------------------------------------------------------------------------
 Version: 2.0.2
 Date: 01.11.2025
   Bug Fixes:

@@ -100,6 +100,7 @@ if util.me.platinum() or util.me.palladium() then
     end
 
     if util.se6() then
+      data.raw.planet.nauvis.map_gen_settings.autoplace_controls["rich-copper-ore"] = {}
       data:extend({
         {
           type = "autoplace-control",
@@ -110,6 +111,9 @@ if util.me.platinum() or util.me.palladium() then
         },
       })
     end
+
+    data.raw.planet.nauvis.map_gen_settings.autoplace_settings.entity.settings["rich-copper-ore"] = {}
+    resource_autoplace.initialize_patch_set("rich-copper-ore", true)
 
     data:extend({
       {

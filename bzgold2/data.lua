@@ -21,8 +21,5 @@ require("compatibility/248k")
 
 local util = require("data-util");
 
-if util.se6() then
-end
-
 -- Must be last
 util.create_list()

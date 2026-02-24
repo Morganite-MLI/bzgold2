@@ -18,7 +18,7 @@
     "? bztin2 >= 2.1.16",
     "? bzgas2",
     "? bzchlorine2",
-    "? 248k-Redux >= 0.1.22",
+    "? 248k-Redux >= 0.1.35",
     "? space-exploration >= 0.7.34",
     "? aai-industry",
     "(?) aai-loaders",

@@ -28,10 +28,10 @@ else
 end
 
 util.add_ingredient("speed-module-3", "mlcc", 5)
-util.add_ingredient("effectivity-module-3", "mlcc", 5)
+util.add_ingredient("efficiency-module-3", "mlcc", 5)
 util.add_ingredient("productivity-module-3", "mlcc", 5)
 util.remove_ingredient("speed-module-3", "cermet")
-util.remove_ingredient("effectivity-module-3", "cermet")
+util.remove_ingredient("efficiency-module-3", "cermet")
 util.remove_ingredient("productivity-module-3", "cermet")
 
 util.add_ingredient("gas-extractor", "silver-brazing-alloy", 10)

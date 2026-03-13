@@ -95,10 +95,10 @@ if util.se6() then
   --------
   --TODO rebalance SE modules more completely
 
-  util.replace_ingredient("effectivity-module-5", "se-holmium-cable", "platinum-ingot", 10)
-  util.replace_ingredient("effectivity-module-5", "se-holmium-cable", "silver-plate")
-  util.replace_ingredient("effectivity-module-5", "se-holmium-cable", "palladium-ingot", 10)
-  util.replace_ingredient("effectivity-module-5", "se-holmium-cable", "gold-ingot", 10)
+  util.replace_ingredient("efficiency-module-5", "se-holmium-cable", "platinum-ingot", 10)
+  util.replace_ingredient("efficiency-module-5", "se-holmium-cable", "silver-plate")
+  util.replace_ingredient("efficiency-module-5", "se-holmium-cable", "palladium-ingot", 10)
+  util.replace_ingredient("efficiency-module-5", "se-holmium-cable", "gold-ingot", 10)
 
   util.replace_ingredient("speed-module-5", "se-heavy-girder", "gold-ingot", 10)
   util.replace_ingredient("speed-module-5", "se-heavy-girder", "palladium-ingot", 10)

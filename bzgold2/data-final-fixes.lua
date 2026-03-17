@@ -37,4 +37,5 @@ end
 require("modules")
 
 -- Must be last
+util.redo_recycling()
 util.create_list()

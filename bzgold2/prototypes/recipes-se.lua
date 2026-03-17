@@ -11,7 +11,7 @@ if util.se6() then
   util.set_item_subgroup("gold-ingot", "gold")
   se_delivery_cannon_recipes["gold-ore"] = {name="gold-ore"}
   se_delivery_cannon_recipes["gold-ingot"] = {name="gold-ingot"}
-  util.se_matter({ore="gold-ore", energy_required=5, quant_out=5, stream_out=30})
+  util.se_matter({ore="gold-ore", energy_required=5, quant_out=5, quant_in=10, stream_out=600})
   if util.me.silver() then
     data:extend({{
       type = "item-subgroup",
@@ -24,7 +24,7 @@ if util.se6() then
     util.set_item_subgroup("silver-brazing-alloy", "silver")
     se_delivery_cannon_recipes["silver-ore"] = {name="silver-ore"}
     se_delivery_cannon_recipes["silver-plate"] = {name="silver-plate"}
-    util.se_matter({ore="silver-ore", energy_required=5, quant_out=5, stream_out=30})
+    util.se_matter({ore="silver-ore", energy_required=5, quant_out=5, quant_in=10, stream_out=600})
   end
   if util.me.platinum() then
     util.set_item_subgroup("platinum-powder", "gold")

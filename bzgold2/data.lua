@@ -18,6 +18,7 @@ require("prototypes/pyroflux-gold")
 require("prototypes/pyroflux-silver")
 
 require("compatibility/248k")
+require("matter")
 
 local util = require("data-util");
 

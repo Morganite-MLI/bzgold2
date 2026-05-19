@@ -8,7 +8,7 @@ util.remove_ingredient("processing-unit", "advanced-circuit")
 util.remove_ingredient("processing-unit", "kr-rare-metals") -- k2
 util.add_ingredient("processing-unit", "cpu", 1)
 util.set_recipe_time("processing-unit", 2)
-util.add_ingredient("processing-unit", "mainboard", 1)
+util.add_ingredient("processing-unit", "mainboard", util.k2() and 2 or 1)
 
 util.add_unlock("se-processing-unit-holmium", "cpu-holmium")
 util.add_unlock("se-processing-unit-holmium", "mainboard-holmium")

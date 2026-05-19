@@ -14,7 +14,7 @@ data:extend({
   {
     type = "item",
     name = "cpu",
-    icon = "__base__/graphics/technology/advanced-circuit.png",
+    icon = "__bzgold2__/graphics/icons/advanced-electronics-2.png",
     icon_size = 256,
     subgroup = "intermediate-product",
     order = "b[cpu]",
@@ -48,7 +48,7 @@ if mods["space-exploration"] then
       type = "recipe",
       name = "cpu-holmium",
       icons = {
-        { icon = "__base__/graphics/technology/advanced-circuit.png", icon_size = 256, },
+        { icon = "__bzgold2__/graphics/icons/advanced-electronics-2.png", icon_size = 256, },
         { icon = "__space-exploration-graphics__/graphics/icons/holmium-solenoid.png", icon_size = 64, scale=.25, shift={-8, -8} },
       },
       category = "crafting-with-fluid",

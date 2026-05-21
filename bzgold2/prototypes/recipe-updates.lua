@@ -72,11 +72,15 @@ end
 if mods.Krastorio2 and util.me.silver() then
   local tc = futil.table.deepcopy(data.raw.recipe["kr-blank-tech-card"])
   tc.name = "blank-tech-card-silver"
-  tc.localised_name = { "item-name.blank-tech-card" }
+  tc.localised_name = {"", {"item-name.kr-blank-tech-card"}, " (", {"item-name.silver-wire"}, ")" }
   data:extend({tc})
   util.replace_ingredient("blank-tech-card-silver", "copper-cable", "silver-wire")
   local amt = util.get_amount("kr-blank-tech-card")
   util.set_product_amount("blank-tech-card-silver", "kr-blank-tech-card", amt)
+  util.add_icon("blank-tech-card-silver", {
+    icon = "__Krastorio2Assets__/icons/items/blank-tech-card-1.png",
+    icon_size = 64, icon_mipmaps = 4
+  })
   util.add_icon("blank-tech-card-silver", {
     icon = "__bzgold2__/graphics/icons/silver-wire.png",
     icon_size = 64, icon_mipmaps = 4, scale = 0.25, shift = {8,-8}

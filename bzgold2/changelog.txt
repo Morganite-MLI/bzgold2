@@ -1,4 +1,15 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.1.2
+Date: 24.05.2026
+  Thanks to Morganite for all the fixes
+  Bug Fixes:
+    - Fix matter liberation/matter fusion values
+    - Move matter recipe generation to data so SE will update things properly
+    - Fix matter liberation recipe icons
+    - Bring back the old CPU icon
+    - Add 2 mainboards to processing unit recipe when K2 is active
+    - Fix localization and icon for K2 tech card with silver wire recipe
+---------------------------------------------------------------------------------------------------
 Version: 2.1.1
 Date: 16.03.2026
   Bug Fixes:

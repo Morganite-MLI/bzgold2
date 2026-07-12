@@ -8,18 +8,27 @@ if util.me.platinum() or util.me.palladium() then
     -- no rich copper
     local rm = futil.table.deepcopy(data.raw.recipe["kr-rare-metals"])
     rm.name = "rare-metals-1"
+    rm.icon = data.raw.item["kr-rare-metals"].icon
     data:extend({ rm })
     util.add_unlock("platinum-processing", "rare-metals-1")
     util.add_unlock("palladium-processing", "rare-metals-1")
     util.add_icon("rare-metals-1", { icon = "__bzgold2__/graphics/icons/platinum-powder.png",
                                      icon_size = 64, scale = 0.25, shift = { -8, 8 } })
+                              
+    local rm2 = futil.table.deepcopy(data.raw.recipe["kr-rare-metals-from-enriched-rare-metals"])
+    rm2.name = "rare-metals-2"
+    data:extend({ rm2 })
+    util.add_icon("rare-metals-2", { icon = "__bzgold2__/graphics/icons/platinum-powder.png",
+                                     icon_size = 64, scale = 0.25, shift = { -8, 8 } })
+    util.add_unlock("platinum-processing", "rare-metals-2")
+    util.add_unlock("palladium-processing", "rare-metals-2")
 
     util.multiply_recipe("kr-rare-metals", 2)
     util.multiply_recipe("rare-metals-1", 2)
     util.multiply_recipe("rare-metals-2", 2)
 
     util.set_main_product("kr-rare-metals", "kr-rare-metals")
-    util.set_product_amount("kr-rare-metals", "kr-rare-metals", 6)
+    util.set_product_amount("rare-metals-1", "kr-rare-metals", 8)
     util.set_main_product("rare-metals-1", "kr-rare-metals")
     util.set_main_product("rare-metals-2", "kr-rare-metals")
 

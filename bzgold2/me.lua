@@ -1,6 +1,7 @@
 local me = {}
 
-me.name = "bzgold2"
+me.name = "bzgold"
+me.filename = "bzgold2"
 me.list = {}
 me.recipes = {
   "electronic-circuit-silver", "silver-plate", "silver-wire",

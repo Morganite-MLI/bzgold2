@@ -5,14 +5,16 @@ local util = require("data-util");
 if util.me.silver() then
   if mods.bobelectronics or mods.MDbobelectronics or mods.MDbobelectronics2 then
     -- alternate electronic component recipe that uses silver
-    local ec = futil.table.deepcopy(data.raw.recipe["basic-electronic-components"])
+    local original_name = "basic-electronic-components"
+    if mods.bobelectronics then original_name = "bob-basic-electronic-components" end
+    local ec = futil.table.deepcopy(data.raw.recipe[original_name])
     ec.name = "basic-electronic-components-silver"
     data:extend({ec})
     util.set_enabled("basic-electronic-components-silver", false)
     util.replace_ingredient("basic-electronic-components-silver", "copper-cable", "silver-wire")
     local bec_icon = {
-      icon = data.raw.item["basic-electronic-components"].icon,
-      icon_size = data.raw.item["basic-electronic-components"].icon_size
+      icon = data.raw.item[original_name].icon,
+      icon_size = data.raw.item[original_name].icon_size
     }
     util.set_icons("basic-electronic-components-silver", {
       bec_icon,
@@ -21,7 +23,7 @@ if util.me.silver() then
         icon_size = 64, icon_mipmaps = 4, scale = 0.3, shift = {-8,-8}
       }
     })
-    util.set_icons("basic-electronic-components", {
+    util.set_icons(original_name, {
       bec_icon,
       {
         icon = "__base__/graphics/icons/copper-cable.png",

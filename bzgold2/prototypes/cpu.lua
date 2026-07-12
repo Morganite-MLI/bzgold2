@@ -23,7 +23,7 @@ data:extend({
   {
     type = "recipe",
     name = "cpu",
-    category = "crafting-with-fluid",
+    categories = {"crafting-with-fluid"},
     order = "d[cpu]",
     enabled = false,
     energy_required = 50,

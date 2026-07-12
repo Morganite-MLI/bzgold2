@@ -32,7 +32,7 @@ if util.me.silver() then
     mods.Krastorio2 and {
       type = "recipe",
       name = "silver-plate",
-      category = "smelting",
+      categories = {"smelting"},
       order = "d[silver-plate]",
       enabled = false,
       energy_required = 8,
@@ -41,7 +41,7 @@ if util.me.silver() then
     } or {
       type = "recipe",
       name = "silver-plate",
-      category = "smelting",
+      categories = {"smelting"},
       order = "d[silver-plate]",
       enabled = false,
       energy_required = 1.6,
@@ -63,7 +63,7 @@ if util.me.silver() then
     {
       type = "recipe",
       name = "silver-wire",
-      category = "crafting",
+      categories = {"crafting"},
       order = "d[silver-wire]",
       enabled = false,
       energy_required = 1,
@@ -94,7 +94,7 @@ if util.me.silver() then
     {
       type = "recipe",
       name = "silver-brazing-alloy",
-      category = "crafting",
+      categories = {"crafting"},
       order = "d[silver-brazing-alloy]",
       enabled = false,
       energy_required = 4,
@@ -142,7 +142,7 @@ if util.me.silver() then
 
     -- small silver byproduct on copper, even if lead is enabled
     if not mods.Krastorio2 and util.me.byproduct() then
-      util.add_product("copper-plate", {type="item", name="silver-ore", amount=1, probability=0.1})
+      util.add_product("copper-plate", {type="item", name="silver-ore", amount=1, independent_probability=0.1})
     end
   else
     if not mods.Krastorio2 then

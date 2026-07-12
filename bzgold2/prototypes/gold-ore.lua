@@ -33,12 +33,12 @@ data:extend({
       results = 
       util.se6() and
       {
-        {type="item", name="gold-ore", amount=1, probability=.75},
-        {type="item", name="stone", amount=1, probability=.25},
+        {type="item", name="gold-ore", amount=1, shared_probability={min = 0, max = .75}},
+        {type="item", name="stone", amount=1, shared_probability={min = .75, max = 1}},
       } or
       {
-        {type="item", name="gold-ore", amount=1, probability=.25},
-        {type="item", name="stone", amount=1, probability=.75},
+        {type="item", name="gold-ore", amount=1, shared_probability={min = .75, max = 1}},
+        {type="item", name="stone", amount=1, shared_probability={min = 0, max = .75}},
       }
     },
     collision_box = {{ -0.1, -0.1}, {0.1, 0.1}},

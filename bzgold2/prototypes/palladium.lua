@@ -24,15 +24,15 @@ data:extend({
     type = "recipe",
     name = "palladium-ingot",
     main_product = "palladium-ingot",
-    category = "smelting",
+    categories = {"smelting"},
     order = "d[palladium-ingot]",
     enabled = false,
     energy_required = 1.6,
     ingredients = {{type="item", name="palladium-powder", amount=1}},
     results = util.me.byproduct() and
     {
-      {type="item", name="palladium-ingot", amount=1, probability=0.95},
-      {type="item", name="sulfur", amount=1, probability=0.05},
+      {type="item", name="palladium-ingot", amount=1, shared_probability={min = 0, max = 0.95}},
+      {type="item", name="sulfur", amount=1, shared_probability={min = 0.95, max = 1}},
     } or  {{type="item", name="palladium-ingot", amount=1}},
   },
 })
@@ -81,7 +81,7 @@ data:extend({
   {
     type = "recipe",
     name = "titanium-palladium-flange",
-    category = "advanced-crafting",
+    categories = {"advanced-crafting"},
     order = "d[palladium-ingot]",
     enabled = false,
     energy_required = 5,
